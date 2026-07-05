@@ -1,0 +1,8 @@
+{
+  "name": "Remix: viết truyện nhân quả",
+  "description": "Hệ thống sáng tác văn học cổ phong kết hợp công nghệ tự động hóa chuỗi kịch bản phân cảnh âm thanh và sản xuất prompt tạo ảnh nhất quán.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
